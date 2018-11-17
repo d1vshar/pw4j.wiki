@@ -11,7 +11,7 @@ Maven:
 <dependency>
     <groupId>io.github.adorable-skullmaster</groupId>
     <artifactId>pw4j</artifactId>
-    <version>1.2.0</version>
+    <version>VERSION</version>
 </dependency>                              
 ```
 
