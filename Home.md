@@ -4,7 +4,7 @@ Welcome to the pw4j wiki!
 
 Download the latest [release](https://github.com/Adorable-SkullMaster/pw4j/releases) or use the following snippet in your build tool:
 
-Replace `VERSION` with the latest version number.
+Replace `VERSION` with the latest version number. ![Maven Central release](https://img.shields.io/maven-central/v/io.github.adorable-skullmaster/pw4j.svg)
 
 Maven:
 ```xml
