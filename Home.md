@@ -81,5 +81,6 @@ PoliticsAndWar politicsAndWar = new PoliticsAndWarBuilder().setTestServerMode(tr
 ## How does this work?
 
 Example: `cacheSize` = 100 and `cacheRetainTime` = 30000
+
 The following setting will mean... "Store the last 100 requests made in last 30s".
 So if you made 101 requests in last 30s... then the 1st request will be "expired" from the cache and will be updated with the new data.
