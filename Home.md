@@ -66,7 +66,7 @@ The wrapper has an inbuilt cache client to process APIs faster. It can store a c
 Instantinize the object this way: 
 
 ```java
-PoliticsAndWar politicsAndWar = new PoliticsAndWarBuilder().setTestServerMode(true,`cacheSize`,`cacheRetainTime`).build();
+PoliticsAndWar politicsAndWar = new PoliticsAndWarBuilder().setTestServerMode(true,cacheSize,cacheRetainTime).build();
 ```
 
 `cacheSize` is the amount of api requests to cache.
