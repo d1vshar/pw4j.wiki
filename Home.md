@@ -22,6 +22,8 @@ dependencies {
 }
 ```
 
+For adding the wrappers as Jars/libraries, download the JAR from [releases](https://github.com/Adorable-SkullMaster/pw4j/releases). AND add GSON v2.8.5 JAR from [maven central](https://mvnrepository.com/artifact/com.google.code.gson/gson/2.8.5) to your path/libraries.
+
 # Basic Usage
 
 To start using the wrapper, build a `PoliticsAndWar` object using `PoliitcsAndWarBuilder`. If you want to access Alliance Members API and Alliance Bank API, 
