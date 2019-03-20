@@ -43,25 +43,25 @@ Now you can get a Nation with
 ```java
 politicsAndWar.getNation(6); //Where 6 is Nation Id
 ```
-or Alliance Bank (if you entred `apiKey`)
+or Alliance Bank (if you entered `apiKey`)
 ```java
 politicsAndWar.getBank(913); //Where 913 is Alliance ID
 ```
 
->**NOTE:** The wrapper DOES NOT share your `apiKey` in any way. It's used within your program's environment, and in no way shared outside of it. Well, it's open source, have a look at the code if you doubt it.
+>**NOTE:** This a barebone wrapper for the API and does not communicate with any external service other than the API itself. Nor does it store any kind of information permanently at an external or even local location. (Everything dies with your program)
 
 # Advanced Usage
 
-The wrapper has an inbuilt cache client to process APIs faster. It can store a certain amount of calls for a certain amount of time.
+The wrapper has an inbuilt cache client to process APIs faster. It can store a certain amount of calls for a certain amount of time. This is disabled by default.
 
-Instantinize the object this way: 
+Instantinize the object this way to change enable/change settings: 
 
 ```java
 PoliticsAndWar politicsAndWar = new PoliticsAndWarBuilder().setEnableCache(true,cacheSize,cacheRetainTime).build();
 ```
 
-`cacheSize` is the amount of api requests to cache.
-`cacheRetainTime` is the time (in milliseconds) for which an api request should be stored.
+`cacheSize` is the limit of the number of API requests to cache.
+`cacheRetainTime` is the time (in milliseconds) for which an API request should be stored.
 
 >**NOTE:**
 >Default values for `cachSize` is 50 & `cacheRetainTime` is 6000. Not providing both parameters will use the default values.
@@ -74,4 +74,4 @@ PoliticsAndWar politicsAndWar = new PoliticsAndWarBuilder().setEnableCache(true,
 Example: `cacheSize` = 100 and `cacheRetainTime` = 30000
 
 The following setting will mean... "Store the last 100 requests made in last 30s".
-So if you made 101 requests in last 30s... then the 1st request will be "expired" from the cache and will be updated with the new data.
+So if you made 101 requests in the last 30s... then the 1st request will be "expired" from the cache and will be updated with the new data.
