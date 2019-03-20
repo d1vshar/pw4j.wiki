@@ -26,24 +26,13 @@ For adding the wrappers as Jars/libraries, download the JAR from [releases](http
 
 # Basic Usage
 
-To start using the wrapper, build a `PoliticsAndWar` object using `PoliitcsAndWarBuilder`. If you want to access Alliance Members API and Alliance Bank API, 
-you'll have to provide 
-the 
-`apiKey`. But `apiKey` is optional.
+To start using the wrapper, build a `PoliticsAndWar` object using `PoliitcsAndWarBuilder`. If you want to access any endpoint, you'll need to provide the `apiKey`. Not providing an `apiKey` will result in a `PoliticsAndWarException` being thrown.
 
-```java
-PoliticsAndWar politicsAndWar = new PoliticsAndWarBuilder().build();
-```
-or 
 ```java
 PoliticsAndWar politicsAndWar = new PoliticsAndWarBuilder().setApiKey("YOUR_API_KEY_STRING").build();
 ```
 
 To use the Test server API,
-```java
-PoliticsAndWar politicsAndWar = new PoliticsAndWarBuilder().setTestServerMode(true).build();
-```
-or 
 ```java
 PoliticsAndWar politicsAndWar = new PoliticsAndWarBuilder().setApiKey("YOUR_API_KEY_STRING").setTestServerMode(true).build();
 ```
@@ -59,7 +48,7 @@ or Alliance Bank (if you entred `apiKey`)
 politicsAndWar.getBank(913); //Where 913 is Alliance ID
 ```
 
->**NOTE:** The wrapper DOES NOT share your `apiKey` in anyway. It's used within your program's environment, and in no way shared outside of it. Well it's open source, have a look at the code if you doubt it.
+>**NOTE:** The wrapper DOES NOT share your `apiKey` in any way. It's used within your program's environment, and in no way shared outside of it. Well, it's open source, have a look at the code if you doubt it.
 
 # Advanced Usage
 
