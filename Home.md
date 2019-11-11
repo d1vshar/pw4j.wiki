@@ -1,26 +1,7 @@
 Welcome to the pw4j wiki!
 
 # Adding to your Java project
-
-Download the latest [release](https://github.com/Adorable-SkullMaster/pw4j/releases) or use the following snippet in your build tool:
-
-Replace `VERSION` with the latest version number. [![Maven Central release](https://img.shields.io/maven-central/v/io.github.adorable-skullmaster/pw4j.svg)](https://mvnrepository.com/artifact/io.github.adorable-skullmaster/pw4j)
-
-Maven:
-```xml
-<dependency>
-    <groupId>io.github.adorable-skullmaster</groupId>
-    <artifactId>pw4j</artifactId>
-    <version>VERSION</version>
-</dependency>                              
-```
-
-Gradle:
-```gradle
-dependencies {
-    compile 'io.github.adorable-skullmaster:pw4j:VERSION'
-}
-```
+Use the latest version from https://github.com/l0llygag/pw4j/packages in your build tool.
 
 For adding the wrappers as Jars/libraries, download the JAR from [releases](https://github.com/Adorable-SkullMaster/pw4j/releases). AND add GSON v2.8.5 JAR from [maven central](https://mvnrepository.com/artifact/com.google.code.gson/gson/2.8.5) to your path/libraries.
 
