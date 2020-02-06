@@ -10,12 +10,12 @@ For adding the wrappers as Jars/libraries, download the JAR from [releases](http
 To start using the wrapper, build a `PoliticsAndWar` object using `PoliitcsAndWarBuilder`. If you want to access any endpoint, you'll need to provide the `apiKey`. Not providing an `apiKey` will result in a `PoliticsAndWarException` being thrown.
 
 ```java
-PoliticsAndWar politicsAndWar = new PoliticsAndWarBuilder().setApiKey("YOUR_API_KEY_STRING").build();
+PoliticsAndWar politicsAndWar = new PoliticsAndWarBuilder().addApiKey("YOUR_API_KEY_STRING").build();
 ```
 
 To use the Test server API,
 ```java
-PoliticsAndWar politicsAndWar = new PoliticsAndWarBuilder().setApiKey("YOUR_API_KEY_STRING").setTestServerMode(true).build();
+PoliticsAndWar politicsAndWar = new PoliticsAndWarBuilder().addApiKey("YOUR_API_KEY_STRING").setTestServerMode(true).build();
 ```
 
 That was the hardest part. :sweat_smile:
@@ -24,18 +24,18 @@ Now you can get a Nation with
 ```java
 politicsAndWar.getNation(6); //Where 6 is Nation Id
 ```
-or Alliance Bank (if you entered `apiKey`)
+or
 ```java
 politicsAndWar.getBank(913); //Where 913 is Alliance ID
 ```
 
->**NOTE:** This a barebone wrapper for the API and does not communicate with any external service other than the API itself. Nor does it store any kind of information permanently at an external or even local location. (Everything dies with your program)
+>**NOTE:** This a in-memory wrapper for the API and does not communicate with any external service other than the API itself. Nor does it store any kind of information permanently at an external or even local location. (Everything dies with your program)
 
 # Advanced Usage
 
 The wrapper has an inbuilt cache client to process APIs faster. It can store a certain amount of calls for a certain amount of time. This is disabled by default.
 
-Instantinize the object this way to change enable/change settings: 
+Instantiate the object this way to change enable/change settings: 
 
 ```java
 PoliticsAndWar politicsAndWar = new PoliticsAndWarBuilder().setEnableCache(true,cacheSize,cacheRetainTime).build();
